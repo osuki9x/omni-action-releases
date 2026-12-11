@@ -7,13 +7,13 @@
     <meta name="application-name" content="Omni Action" />
     <meta
       name="description"
-      content="Build repeatable interface workflows as readable macros, run them from a shortcut or radial menu, and speed up daily editing with live utilities. Omni Action 3.3 supports DaVinci Resolve Studio and Adobe Premiere Pro on macOS."
+      content="Build repeatable interface workflows as readable macros, customize per-app mouse buttons and smooth scrolling, adjust parameters with the scroll wheel, and run actions from a shortcut or radial menu. Omni Action 3.4 supports DaVinci Resolve Studio and Adobe Premiere Pro on macOS."
     />
     <link rel="canonical" href="https://osuki9x.github.io/omni-action-releases/" />
     <meta property="og:title" content="Omni Action — Build once. Run in a moment." />
     <meta
       property="og:description"
-      content="A visual automation workspace for macOS. Version 3.3 includes official DaVinci Resolve Studio and Adobe Premiere Pro integrations, Effect Setups, and live editing utilities."
+      content="A visual automation workspace for macOS. Version 3.4 includes official DaVinci Resolve Studio and Adobe Premiere Pro integrations, per-app Mouse &amp; Smooth Scroll control, Scroll Wheel adjustment, Effect Setups, and live editing utilities."
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Omni Action" />
@@ -42,7 +42,7 @@
         "name": "Omni Action",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "macOS",
-        "description": "A visual automation workspace for repeatable interface workflows and live editing utilities. Version 3.3 includes official DaVinci Resolve Studio and Adobe Premiere Pro integrations.",
+        "description": "A visual automation workspace for repeatable interface workflows, per-app mouse customization and smooth scrolling, scroll-wheel adjustment, radial menus, and live editing utilities. Version 3.4 includes official DaVinci Resolve Studio and Adobe Premiere Pro integrations.",
         "url": "https://osuki9x.github.io/omni-action-releases/",
         "downloadUrl": "https://github.com/osuki9x/omni-action-releases/releases/latest"
       }
@@ -86,7 +86,7 @@
           <div class="hero-copy reveal">
             <div class="eyebrow">
               <span class="eyebrow-dot"></span>
-              <span data-version-label>Omni Action 3.3</span>
+              <span data-version-label>Omni Action 3.4</span>
               <span class="eyebrow-divider"></span>
               Visual automation for macOS
             </div>
@@ -96,8 +96,8 @@
             </h1>
             <p class="hero-lede">
               Turn a sequence you repeat into one action. Build it as readable
-              steps, give it a shortcut or a place in the radial menu, then run
-              it without retracing every click.
+              steps, trigger it from a shortcut, mouse button, or radial menu,
+              and dial in edits with live utilities and smooth scrolling.
             </p>
             <div class="hero-actions">
               <a class="button button--primary" href="#install">
@@ -178,7 +178,7 @@
                   </div>
                   <figcaption>
                     <strong>Build in one visual workspace.</strong>
-                    <span>Macros, triggers, radial menus, and utilities stay together.</span>
+                    <span>Macros, mouse, radial menus, and utilities stay together.</span>
                   </figcaption>
                 </figure>
 
@@ -201,7 +201,7 @@
                   </div>
                   <figcaption>
                     <strong>Arrange the menu around your gesture.</strong>
-                    <span>Drag an item to place it where it feels natural.</span>
+                    <span>Drag items directly to swap, reorder, or nest submenus.</span>
                   </figcaption>
                 </figure>
 
@@ -233,8 +233,8 @@
       <section class="proof-strip" aria-label="Omni Action capabilities">
         <div class="shell proof-grid">
           <div><strong>Builder</strong><span>Readable, reorderable steps</span></div>
-          <div><strong>Target Picker</strong><span>Capture interface controls or points</span></div>
-          <div><strong>Radial Menu</strong><span>Actions under the cursor</span></div>
+          <div><strong>Mouse &amp; Scroll</strong><span>Per-app buttons, gestures &amp; smooth scroll</span></div>
+          <div><strong>Radial Menu</strong><span>Multi-level actions under the cursor</span></div>
           <div><strong>Local &amp; signed</strong><span>Local data, verified releases</span></div>
         </div>
       </section>
@@ -279,8 +279,9 @@
                 <span class="panel-kicker panel-kicker--orange">02 · RADIAL MENU</span>
                 <h3>Useful actions, one gesture away.</h3>
                 <p>
-                  Arrange macros around the cursor. Labels, icons, spacing,
-                  animation, and per-item styling can be tuned in the same Builder.
+                  Drag items directly on the preview to swap, insert, or nest
+                  submenus. Tune labels, icons, spacing, animation, and styling
+                  in the same Builder.
                 </p>
                 <div class="metric-row">
                   <div><strong>Shortcut</strong><span>to open</span></div>
@@ -381,8 +382,8 @@
                 <img src="assets/builder-icons/radial.svg" alt="" />
               </div>
               <h3>Assign</h3>
-              <p>Give the macro a shortcut or a place in the radial menu.</p>
-              <span class="workflow-caption">Shortcut · Radial Menu · Builder</span>
+              <p>Bind the action to a shortcut, mouse button or gesture, or radial slot.</p>
+              <span class="workflow-caption">Shortcut · Mouse · Radial Menu</span>
             </article>
             <article class="workflow-card reveal">
               <span class="workflow-number">03</span>
@@ -432,12 +433,13 @@
             <span class="panel-kicker">INTEGRATIONS</span>
             <h2>One Builder.<br />App-aware actions.</h2>
             <p>
-              The Builder, Target Picker, triggers, radial menu, and Utilities
-              form the shared workspace. Each integration adds its own command
-              catalog, Effect Setups, and app-aware editing tools.
+              The Builder, Mouse workspace, Target Picker, triggers, radial
+              menu, and Utilities form the shared foundation. Each integration
+              adds its own command catalog, Effect Setups, and app-aware
+              editing tools.
             </p>
             <p class="integration-note">
-              Version 3.3 ships with official integrations for DaVinci Resolve
+              Version 3.4 ships with official integrations for DaVinci Resolve
               Studio (21.1 &amp; 21.2) and Adobe Premiere Pro (26.5 &amp; 27.0).
             </p>
           </div>
@@ -455,12 +457,12 @@
                 <i>Available</i>
               </div>
               <ul>
-                <li><span>✓</span> Effect Setups, sub-second Adjustment Clips &amp; full FX</li>
-                <li><span>✓</span> Track Controls with Isolate, Track Height &amp; Speed Change</li>
-                <li><span>✓</span> Smooth Scrub, Maximize Panel &amp; Input Source utilities</li>
+                <li><span>✓</span> Hybrid Snapshot Effect Setups, Adjustment Clips &amp; full FX</li>
+                <li><span>✓</span> Keyframe-aware Scroll Wheel adjust across 18 targets</li>
+                <li><span>✓</span> 8-command Track Suite, Smooth Scrub &amp; Maximize Panel</li>
               </ul>
               <div class="integration-card__footer">
-                Included in <span data-version-short>v3.3</span>
+                Included in <span data-version-short>v3.4</span>
               </div>
             </article>
 
@@ -478,10 +480,10 @@
               <ul>
                 <li><span>✓</span> Capture &amp; replay Effect Setups, transitions &amp; keyframes</li>
                 <li><span>✓</span> Middle-Click Pan, Smooth Playhead &amp; Input Source utilities</li>
-                <li><span>✓</span> Automatic background companion &amp; live shortcut sync</li>
+                <li><span>✓</span> Per-app Mouse bindings, automatic companion &amp; shortcut sync</li>
               </ul>
               <div class="integration-card__footer">
-                Included in <span data-version-short>v3.3</span>
+                Included in <span data-version-short>v3.4</span>
               </div>
             </article>
           </div>
@@ -561,7 +563,7 @@
           <div class="requirements reveal">
             <div>
               <span class="requirement-icon requirement-icon--mac"></span>
-              <span><strong>macOS</strong><small>Apple silicon</small></span>
+              <span><strong>macOS 13.0+</strong><small>Apple silicon</small></span>
             </div>
             <div>
               <span class="requirement-icon requirement-icon--app">
@@ -590,9 +592,9 @@
             <span class="panel-kicker panel-kicker--green">LOCAL DATA · VERIFIED RELEASES</span>
             <h2>Your work stays yours.</h2>
             <p>
-              Macros, triggers, radial menus, presets, utilities, and settings
-              stay on your Mac. Updates are signed and verified before the app
-              package is replaced.
+              Macros, radial menus, presets, triggers, mouse bindings,
+              utilities, and settings stay on your Mac. Updates are signed and
+              verified before the app package is replaced.
             </p>
           </div>
           <a
@@ -617,21 +619,23 @@
             <details class="reveal">
               <summary>What can Omni Action automate today?</summary>
               <p>
-                Version 3.3 supports DaVinci Resolve Studio (21.1 &amp; 21.2) and
-                Adobe Premiere Pro (26.5 &amp; 27.0). Build macros combining app
-                commands, Effect Setups, keys, text, timing, mouse actions,
-                repeat logic, and captured interface targets—plus toggle live
-                editing utilities for playhead scrubbing, panel maximize, track
-                headers, middle-click panning, and automatic input-source
-                switching.
+                Version 3.4 supports DaVinci Resolve Studio (21.1 &amp; 21.2) and
+                Adobe Premiere Pro (26.5 &amp; 27.0) on macOS 13.0+ (Apple
+                silicon). Build visual macros combining app commands, Effect
+                Setups, keys, text, timing, mouse actions, and captured
+                interface targets; customize per-app mouse buttons, 4-way
+                gestures, MX Master 4 haptics, and smooth scrolling; adjust
+                DaVinci parameters with the scroll wheel; and toggle live
+                editing utilities.
               </p>
             </details>
             <details class="reveal">
               <summary>Which editing apps are supported?</summary>
               <p>
-                Omni Action 3.3 includes official integrations for DaVinci
-                Resolve Studio and Adobe Premiere Pro, plus custom app profiles
-                using a shared Builder and integration layer.
+                Omni Action 3.4 includes official integrations for DaVinci
+                Resolve Studio (including 21.2.1) and Adobe Premiere Pro
+                (including 27.0.1 and 26.5.4), plus custom app profiles using
+                the shared Builder, Mouse, and Radial Menu workspace.
               </p>
             </details>
             <details class="reveal">
@@ -651,8 +655,10 @@
             <details class="reveal">
               <summary>Will an update remove my macros or presets?</summary>
               <p>
-                No. User content lives outside the replaceable app package.
-                The installer preserves it and backs up the previous package.
+                No. Macros, radial menus, presets, triggers, mouse bindings,
+                utilities, and settings live outside the replaceable app
+                package. The installer preserves them and backs up the previous
+                package.
               </p>
             </details>
             <details class="reveal">
